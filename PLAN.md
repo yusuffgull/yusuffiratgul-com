@@ -18,5 +18,12 @@
 - [ ] Jury audit after deploy
 - [ ] Commit changes (sandbox blocks `.git/index.lock` creation)
 
+## Faz 3 — Sekine product page
+- [x] TR product page + EN mirror, hreflang, sitemap, OG image, screenshots (WebP)
+- [x] Old `#privacy` / `#support` anchors forwarded to `/sekine/en/`
+- [x] TR purchases section lists the annual subscription
+- [x] 404 redesign
+- [ ] Merge to main after review (user)
+
 ## Kalan genel işler
 - Billune App Store link or “Coming soon” decision
