@@ -513,7 +513,7 @@ body.product .get-card img { position: relative; width: 88px; height: 88px; bord
 
 /* inline links that stand alone: 24px+ tap target and a filled hover */
 body.product .inlink { display: inline-block; padding: 3px 6px; margin: 0 -6px; border-radius: 8px; color: inherit; text-underline-offset: 4px; }
-body.product .inlink:hover { background: #030302; color: #fff3e7; text-decoration: none; }
+body.product .inlink:hover { background: #030302; color: #fff3e7; text-decoration: none; transform: translateY(-1px); }
 body.product .policy-body .inlink { color: var(--link); }
 body.product .policy-body .inlink:hover { background: var(--ink); color: var(--paper); }
 
