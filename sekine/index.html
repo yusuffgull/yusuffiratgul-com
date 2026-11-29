@@ -3,78 +3,336 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Sekine: Gizlilik Politikası ve Destek</title>
-<meta name="description" content="Sekine uygulamasının gizlilik politikası, veri kullanımı açıklamaları ve geliştirici destek bilgileri.">
+<script>(function(h){if(h==='#privacy'||h==='#support')location.replace('/sekine/en/'+h)})(location.hash)</script>
+<script>(function(d){var m=window.matchMedia;if(m&&!m('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion')})(document.documentElement)</script>
+<title>Sekine: Ezan ve Namaz Vakti, reklamsız ve izlemesiz</title>
+<meta name="description" content="Sekine; Diyanet uyumlu namaz vakitleri, kıble pusulası, Ramazan imsakiyesi, widget ve Apple Watch ile. Reklam, hesap ve izleme yok. Gizlilik ve destek de burada.">
 <link rel="canonical" href="https://yusuffiratgul.com/sekine/">
+<link rel="alternate" hreflang="tr" href="https://yusuffiratgul.com/sekine/">
+<link rel="alternate" hreflang="en" href="https://yusuffiratgul.com/sekine/en/">
+<link rel="alternate" hreflang="x-default" href="https://yusuffiratgul.com/sekine/">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<meta property="og:title" content="Sekine: Gizlilik Politikası ve Destek">
-<meta property="og:description" content="Sekine uygulamasının gizlilik politikası, veri kullanımı açıklamaları ve geliştirici destek bilgileri.">
-<meta property="og:image" content="https://yusuffiratgul.com/assets/og/og.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://yusuffiratgul.com/sekine/">
+<meta property="og:title" content="Sekine: Ezan ve Namaz Vakti">
+<meta property="og:description" content="Diyanet uyumlu namaz vakitleri, kıble, Ramazan imsakiyesi, widget ve Apple Watch. Reklam, hesap ve izleme yok.">
+<meta property="og:image" content="https://yusuffiratgul.com/assets/og/sekine.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Yusuf Fırat Gül, a developer ID card styled like a passport data page">
+<meta property="og:image:alt" content="Sekine uygulama kimlik kartı ve namaz vakitleri ekranı">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sekine: Ezan ve Namaz Vakti">
+<meta name="twitter:description" content="Diyanet uyumlu namaz vakitleri, kıble, Ramazan imsakiyesi, widget ve Apple Watch. Reklam, hesap ve izleme yok.">
+<meta name="twitter:image" content="https://yusuffiratgul.com/assets/og/sekine.jpg">
+<meta name="apple-itunes-app" content="app-id=6796900944">
+<meta name="theme-color" content="#fff3e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17120d" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/assets/apps/sekine/home.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<script src="/site.js" defer></script>
 </head>
-<body class="sekine">
+<body class="home product sekine">
 <a class="skip" href="#main">İçeriğe geç</a>
-<main class="wrap" id="main">
-  <div class="top"><a href="/">← Yusuf Fırat Gül</a><span class="muted">Sekine</span></div>
-  <header class="app-id">
-    <img class="app-id-icon" src="/assets/apps/sekine.webp" alt="" width="72" height="72">
-    <div class="app-id-text">
-      <p class="app-id-top" aria-hidden="true"><span>APP ID</span><span class="id-chip"></span></p>
-      <h1>Sekine</h1>
-      <p class="lead">Gizlilik Politikası ve Destek · Privacy Policy &amp; Support</p>
+
+<header class="site-header">
+  <div class="shell bar">
+    <div class="brand">
+      <a class="wordmark" href="/tr/" aria-label="yfg. Yusuf Fırat Gül, ana sayfa">yfg.</a>
+      <span class="status">SEKINE · APP ID</span>
     </div>
-  </header>
-  <div class="chips"><a href="#gizlilik">Gizlilik Politikası</a><a href="#destek">Destek</a><a href="#privacy">English</a></div>
+    <nav class="nav" aria-label="Ana menü">
+      <a href="#ritim">Ritim</a>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#premium">Premium</a>
+      <a href="#gizlilik">Gizlilik</a>
+      <a href="#destek">Destek</a>
+    </nav>
+    <nav class="lang" aria-label="Dil">
+      <a href="/sekine/" hreflang="tr" lang="tr" aria-current="true">TR</a> / <a href="/sekine/en/" hreflang="en" lang="en">EN</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-haspopup="dialog" aria-controls="menu" aria-expanded="false">Menü</button>
+  </div>
+</header>
 
-  <h2 id="gizlilik">Gizlilik Politikası</h2>
-  <p class="muted">Son güncelleme: 23 Ağustos 2026</p>
-  <p>Sekine, gizliliğe saygıyı temel bir ilke olarak benimser. Kısaca: <strong>hiçbir kişisel verinizi toplamıyor, saklamıyor veya paylaşmıyoruz.</strong></p>
+<dialog class="menu" id="menu" aria-label="Menü">
+  <button class="menu-close" type="button">Kapat</button>
+  <nav aria-label="Mobil menü">
+    <a href="#ritim">Ritim</a>
+    <a href="#ozellikler">Özellikler</a>
+    <a href="#premium">Premium</a>
+    <a href="#gizlilik">Gizlilik</a>
+    <a href="#destek">Destek</a>
+  </nav>
+</dialog>
 
-  <h3>Topladığımız veriler</h3>
-  <p><strong>Hiçbiri.</strong> Sekine'nin arka uç sunucusu, hesabı, girişi veya analiz/izleme yazılımı (SDK) yoktur. Reklam göstermez, reklam ağı içermez.</p>
+<main id="main">
+  <section class="shell hero" aria-labelledby="hero-h">
+    <div class="hero-copy">
+      <p class="eyebrow">SEKINE · EZAN VE NAMAZ VAKTİ</p>
+      <h1 id="hero-h">Vakti bilir, <em>seni tanımaz.</em></h1>
+      <p class="lede">Diyanet uyumlu namaz vakitleri, kıble pusulası ve Ramazan imsakiyesi; iPhone'unda, Apple Watch'unda ve kilit ekranında. Reklam yok, hesap yok, izleme yok.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="https://apps.apple.com/app/id6796900944" rel="noopener">App Store'da indir <span class="arr" aria-hidden="true">↗</span></a>
+        <a class="btn btn-ghost" href="#ozellikler">Özellikler <span class="arr" aria-hidden="true">↓</span></a>
+      </div>
+      <p class="cta-note">ÜCRETSİZ · PREMIUM İSTEĞE BAĞLI</p>
+    </div>
 
-  <h3>Konum</h3>
-  <ul>
-    <li>Konumunuz, bulunduğunuz yere göre namaz vakitlerini belirlemek için <strong>cihazınızda</strong> işlenir.</li>
-    <li>Konumunuz tarafımızca <strong>toplanmaz, saklanmaz, satılmaz</strong> ve kimliğinizle ilişkilendirilmez. Vakit servislerine iletilen bilgi aşağıdaki "İnternet bağlantısı" bölümünde açıklanmıştır.</li>
-  </ul>
+    <div class="hero-stage">
+      <div class="phones">
+        <figure class="phone phone-back"><img src="/assets/apps/sekine/ramadan.webp" alt="Sekine Ramazan ekranı: imsaka kalan süre ve oruç takibi" width="600" height="1304"></figure>
+        <figure class="phone phone-front"><img src="/assets/apps/sekine/home.webp" alt="Sekine ana ekranı: sıradaki vakit İmsak, kalan süre ve günün altı vakti" width="600" height="1304" fetchpriority="high"></figure>
+      </div>
+      <figure class="idcard">
+        <figcaption class="sr-only">Sekine'nin pasaport veri sayfası gibi tasarlanmış uygulama kimlik kartı: platform iOS ve watchOS, toplanan veri yok, izleyici sıfır, reklam yok.</figcaption>
+        <div class="id-top"><span>APP ID · UYGULAMA KİMLİĞİ</span><span class="country">TUR</span><span class="id-chip" aria-hidden="true"></span></div>
+        <div class="id-main">
+          <div class="photo" aria-hidden="true"><img src="/assets/apps/sekine.webp" alt="" width="256" height="256"></div>
+          <dl class="fields">
+            <div><dt><span lang="tr">Ad</span> / <span lang="en">Name</span></dt><dd>Sekine</dd></div>
+            <div><dt><span lang="tr">Tür</span> / <span lang="en">Kind</span></dt><dd>Namaz vakti</dd></div>
+            <div class="wide"><dt>Platform</dt><dd class="keep">iOS · watchOS</dd></div>
+            <div><dt><span lang="tr">Veri toplanan</span> / <span lang="en">Data</span></dt><dd class="nil">Yok</dd></div>
+            <div><dt><span lang="tr">İzleyici</span> / <span lang="en">Trackers</span></dt><dd class="nil">0</dd></div>
+            <div><dt><span lang="tr">Reklam</span> / <span lang="en">Ads</span></dt><dd class="nil">Yok</dd></div>
+            <div><dt><span lang="tr">Hesap</span> / <span lang="en">Account</span></dt><dd class="nil">Yok</dd></div>
+          </dl>
+        </div>
+<pre class="mrz" aria-hidden="true">A&lt;TURSEKINE&lt;&lt;6796900944&lt;&lt;&lt;&lt;&lt;&lt;&lt;
+NODATA&lt;NOSDK&lt;&lt;NOADS&lt;&lt;NOACCT&lt;&lt;0
+GUL&lt;&lt;YUSUF&lt;FIRAT&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;</pre>
+        <span class="scan" aria-hidden="true"></span>
+      </figure>
+      <div class="verify-row">
+        <button class="verify-btn" type="button" hidden>Doğrula ▸</button>
+        <ul class="checks" aria-label="Gizlilik denetimi">
+          <li>REKLAM YOK</li>
+          <li>SDK YOK</li>
+          <li>HESAP YOK</li>
+          <li>KONUM CİHAZDA</li>
+        </ul>
+        <p class="result"><strong>toplanan veri: yok ✓</strong></p>
+        <p class="sr-only" aria-live="polite" data-verify-status></p>
+      </div>
+    </div>
+  </section>
 
-  <h3>İnternet bağlantısı</h3>
-  <p>Sekine, seçtiğiniz il/ilçe için namaz vakitlerini bir kez indirip cihazınızda saklar ve ardından çevrimdışı çalışır. Vakitleri indirmek için Diyanet İşleri Başkanlığı kaynaklı vakit servisine (ezanvakti / namazvakti.diyanet.gov.tr) ve yedek olarak Aladhan vakit servisine yalnızca <strong>seçtiğiniz konumun bilgisi (il/ilçe veya koordinat)</strong> iletilir. Aylık imsakiyede Diyanet'in yayımladığı pencerenin ötesindeki günler için ("yaklaşık" vakitler) aynı konumun koordinatı (yaklaşık 1 km'ye yuvarlanmış olarak) Aladhan servisine iletilir. Kimliğinizi belirleyen hiçbir bilgi (isim, e-posta, cihaz kimliği vb.) gönderilmez.</p>
+  <section class="shell block" id="ritim" aria-labelledby="ritim-h">
+    <p class="label">01: GÜNÜN RİTMİ <span lang="en">/ Rhythm</span></p>
+    <h2 class="h2" id="ritim-h">Gün beş vakitle ölçülür. Sekine sıradakini hep bilir.</h2>
+    <p class="sub">Ana ekranda sıradaki vakit ve ona kalan süre, altında günün bütün vakitleri. Aylık çizelge, widget'lar ve bildirimler aynı vakitlerle çalışır.</p>
+    <div class="rhythm-card">
+      <p class="rhythm-meta"><span><b>ÖRNEK GÜN</b> · İSTANBUL · 25 AĞUSTOS</span><span>00:00 ile 24:00 arası</span></p>
+      <div class="rhythm">
+        <span class="band" aria-hidden="true"></span>
+        <ol class="rhythm-list" aria-label="Örnek günün vakitleri">
+          <li style="--t:.1972"><span class="v">İmsak</span><time>04:44</time></li>
+          <li class="sun" style="--t:.2618"><span class="v">Güneş</span><time>06:17</time></li>
+          <li style="--t:.5493"><span class="v">Öğle</span><time>13:11</time></li>
+          <li style="--t:.7056"><span class="v">İkindi</span><time>16:56</time></li>
+          <li style="--t:.8306"><span class="v">Akşam</span><time>19:56</time></li>
+          <li style="--t:.8910"><span class="v">Yatsı</span><time>21:23</time></li>
+        </ol>
+        <p class="now" data-now hidden><span>İSTANBUL ŞU AN <time data-now-time></time></span></p>
+      </div>
+      <p class="hours" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></p>
+      <p class="rhythm-note">Bu çizelge örnektir. Uygulama vakitleri seçtiğin konuma göre getirir.</p>
+    </div>
+  </section>
 
-  <h3>Bildirimler</h3>
-  <p>Namaz vakti bildirimleri tamamen cihazınızda, yerel olarak zamanlanır. Bildirim içeriği cihazınızdan dışarı çıkmaz.</p>
+  <section class="shell block" id="ozellikler" aria-labelledby="ozellikler-h">
+    <p class="label">02: ÖZELLİKLER <span lang="en">/ Features</span></p>
+    <h2 class="h2" id="ozellikler-h">Bir namaz uygulamasında olması gereken her şey. Fazlası değil.</h2>
+    <ul class="features">
+      <li class="feat">
+        <div class="feat-shot" style="--ft:#a9dcd4"><figure class="phone"><img src="/assets/apps/sekine/qibla.webp" alt="Kıble ekranı: kuzeyden Kâbe yönüne 152 derece" width="600" height="1304" loading="lazy" decoding="async"></figure></div>
+        <div class="feat-body"><p class="feat-num">02.1 · KIBLE</p><h3>Kıble pusulası</h3><p>Pusula Kâbe yönünü gösterir. Telefon kıbleye hizalandığında hafif bir titreşimle haber verir.</p></div>
+      </li>
+      <li class="feat">
+        <div class="feat-shot" style="--ft:#fde99b"><figure class="phone"><img src="/assets/apps/sekine/ramadan.webp" alt="Ramazan ekranı: imsaka kalan süre" width="600" height="1304" loading="lazy" decoding="async"></figure></div>
+        <div class="feat-body"><p class="feat-num">02.2 · RAMAZAN</p><h3>İmsakiye ve iftar</h3><p>Sahur ve iftar vakitleriyle imsakiye, sahur hatırlatıcısı, kilit ekranında iftar geri sayımı (Live Activity) ve Ramazan widget'ı.</p></div>
+      </li>
+      <li class="feat">
+        <div class="feat-shot" style="--ft:#b8caf5"><figure class="phone"><img src="/assets/apps/sekine/monthly.webp" alt="Aylık vakitler tablosu" width="600" height="1304" loading="lazy" decoding="async"></figure></div>
+        <div class="feat-body"><p class="feat-num">02.3 · AYLIK</p><h3>Aylık vakitler</h3><p>Ayın bütün vakitleri tek tabloda. Önündeki günleri görerek plan yap.</p></div>
+      </li>
+      <li class="feat">
+        <div class="feat-shot" style="--ft:#f7c6b5"><figure class="phone"><img src="/assets/apps/sekine/kaza.webp" alt="Kaza takibi ekranı: vakit vakit kalan kaza sayıları ve seri" width="600" height="1304" loading="lazy" decoding="async"></figure></div>
+        <div class="feat-body"><p class="feat-num">02.4 · KAZA VE ZİKİR</p><h3>Kaza takibi, tesbih</h3><p>Kılamadığın namazları vakit vakit takip et. Tesbih sayacıyla zikrini say.</p></div>
+      </li>
+      <li class="feat">
+        <div class="feat-shot center" style="--ft:#ecd9bf"><figure class="watch"><img src="/assets/apps/sekine/watch.webp" alt="Apple Watch: İstanbul, sıradaki vakit İmsak ve günün vakitleri" width="300" height="366" loading="lazy" decoding="async"></figure></div>
+        <div class="feat-body"><p class="feat-num">02.5 · APPLE WATCH</p><h3>Bileğinde <span class="tag">PREMIUM</span></h3><p>Apple Watch uygulaması ve komplikasyonlar: sıradaki vakit, telefonu çıkarmadan.</p></div>
+      </li>
+      <li class="feat">
+        <div class="feat-shot center" style="--ft:#9bd8a9">
+          <div class="widget-stack" aria-hidden="true">
+            <div class="wdg"><small>SIRADAKİ VAKİT</small><b>Akşam</b><span>19:56</span></div>
+            <div class="wdg row"><small>KİLİT EKRANI</small><span>Yatsı 21:23</span></div>
+          </div>
+        </div>
+        <div class="feat-body"><p class="feat-num">02.6 · WİDGET VE BİLDİRİM</p><h3>Ana ve kilit ekranı</h3><p>Ana ekran ve kilit ekranı widget'ları, nazik bildirim seçenekleri ve temalar.</p></div>
+      </li>
+    </ul>
+  </section>
 
-  <h3>Satın almalar</h3>
-  <p>Uygulama içi satın almalar (Ömürlük Premium ve bağışlar) tamamen <strong>Apple</strong> tarafından yürütülür. Ödeme bilgilerinizi görmez, toplamaz ve saklamayız; satın alma durumu yalnızca cihazınızda tutulur. Kendi sunucumuz veya hesap sistemimiz yoktur.</p>
+  <section class="shell block" id="premium" aria-labelledby="premium-h">
+    <p class="label">03: ÜCRETSİZ VE PREMIUM <span lang="en">/ Free and Premium</span></p>
+    <h2 class="h2" id="premium-h">Temel olan her şey ücretsiz.</h2>
+    <p class="sub">Premium; yıllık abonelik ya da tek seferlik ömürlük satın alma olarak sunulur. Satın almaları Apple yürütür.</p>
+    <div class="plans">
+      <article class="plan" aria-labelledby="plan-free">
+        <p class="plan-k">ÜCRETSİZ ÇEKİRDEK</p>
+        <h3 id="plan-free">Herkes için</h3>
+        <ul>
+          <li>Bütün namaz vakitleri</li>
+          <li>Kıble pusulası</li>
+          <li>Widget'lar</li>
+          <li>Bildirimler</li>
+        </ul>
+      </article>
+      <article class="plan pro" aria-labelledby="plan-pro">
+        <p class="plan-k">PREMIUM · YILLIK VEYA ÖMÜRLÜK</p>
+        <h3 id="plan-pro">Destekleyenler için</h3>
+        <ul>
+          <li>Ek temalar</li>
+          <li>Apple Watch uygulaması</li>
+          <li>Birden fazla konum</li>
+          <li>Her vakit için ayrı bildirim sesi</li>
+          <li>Kaza geçmişi istatistikleri</li>
+        </ul>
+      </article>
+    </div>
+  </section>
 
-  <h3>Çocukların gizliliği</h3>
-  <p>Sekine her yaştan kullanıcıya uygundur ve hiçbir kişisel veri toplamadığından çocuklardan da veri toplamaz.</p>
+  <section class="shell block" id="veri" aria-labelledby="veri-h">
+    <p class="label">04: VAKİT VE VERİ <span lang="en">/ Data</span></p>
+    <h2 class="h2" id="veri-h">Vakit servisine giden tek bilgi: seçtiğin konum.</h2>
+    <p class="sub">Türkiye'de, Birleşik Krallık'ta, Avrupa'da ve dünyanın her yerinde çalışır. Vakitler bir kez indirilir, sonra cihazında saklanır.</p>
+    <div class="data-grid">
+      <div class="panel">
+        <h3>Vakit kaynağı, sırayla</h3>
+        <ol class="chain">
+          <li><b>Diyanet uyumlu vakitler</b><span>ezanvakti.emushaf.net aynası üzerinden.</span></li>
+          <li><b>Aladhan</b><span>Birinci kaynağa ulaşılamazsa yedek.</span></li>
+          <li><b>Cihazda hesaplama</b><span>Son çare olarak yerel hesap.</span></li>
+        </ol>
+        <p class="fine">Sekine bağımsız bir uygulamadır. Diyanet İşleri Başkanlığı ile bir bağı yoktur.</p>
+      </div>
+      <div class="panel">
+        <h3>Veri defteri</h3>
+        <dl class="ledger">
+          <div><dt>Reklam</dt><dd>YOK</dd></div>
+          <div><dt>İzleme</dt><dd>YOK</dd></div>
+          <div><dt>Hesap</dt><dd>YOK</dd></div>
+          <div><dt>Analiz SDK'sı</dt><dd>YOK</dd></div>
+          <div><dt>Sunucu</dt><dd>YOK</dd></div>
+          <div><dt>Konum</dt><dd>~1 KM, CİHAZDA</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
 
-  <h3>Değişiklikler</h3>
-  <p>Bu politika güncellenirse bu sayfada yayımlanır ve “Son güncelleme” tarihi değiştirilir.</p>
+  <section class="shell get" aria-labelledby="get-h">
+    <div class="get-card">
+      <img src="/assets/apps/sekine.webp" alt="" width="88" height="88" loading="lazy">
+      <div>
+        <h2 id="get-h">Sıradaki vakit, cebinde.</h2>
+        <p>Sekine'yi App Store'dan ücretsiz indir. Geliştiren: <a class="inlink" href="/tr/">Yusuf Fırat Gül</a>.</p>
+      </div>
+      <a class="btn btn-solid" href="https://apps.apple.com/app/id6796900944" rel="noopener">App Store'da indir <span class="arr" aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 
-  <h2 id="destek">Destek</h2>
-  <p>Bir sorun, öneri veya sorunuz mu var? Doğrudan geliştiriciye ulaşır.</p>
-  <a class="contact" href="mailto:yusuff.gull@icloud.com?subject=Sekine%20destek">yusuff.gull@icloud.com</a>
+  <section class="shell block policy" id="gizlilik" aria-labelledby="gizlilik-h">
+    <div class="policy-head">
+      <p class="label">05: GİZLİLİK <span lang="en">/ Privacy</span></p>
+      <h2 id="gizlilik-h">Gizlilik Politikası</h2>
+      <p class="muted">Son güncelleme: 29 Kasım 2026</p>
+    </div>
+    <div class="policy-body">
+      <p>Sekine, gizliliğe saygıyı temel bir ilke olarak benimser. Kısaca: <strong>hiçbir kişisel verinizi toplamıyor, saklamıyor veya paylaşmıyoruz.</strong></p>
 
-  <h2 id="privacy">Privacy Policy (English)</h2>
-  <p class="muted">Last updated: August 23, 2026</p>
-  <p>Sekine is built around privacy. In short: <strong>we do not collect, store, or share any of your personal data.</strong></p>
-  <ul>
-    <li><strong>No data collection.</strong> No backend, no account, no login, no analytics/tracking SDKs, no ads.</li>
-    <li><strong>Location</strong> is processed <strong>on your device</strong> to determine local prayer times. We never collect, store remotely or sell it, and it is not linked to your identity. What is sent to the times services is described under "Network use".</li>
-    <li><strong>Network use:</strong> to download prayer times for your selected district, only the location you choose (district or coordinates) is sent to a Diyanet-sourced times service (ezanvakti / namazvakti.diyanet.gov.tr) and, as a fallback and for approximate times beyond Diyanet's published window in the monthly timetable, the Aladhan service (coordinates are rounded to roughly 1 km). No identifying information is transmitted. Times are cached on-device and the app then works offline.</li>
-    <li><strong>Notifications</strong> are scheduled locally on your device.</li>
-    <li><strong>Purchases</strong> (lifetime Premium, the annual subscription and tips) are handled entirely by Apple. We never see, collect, or store your payment details; entitlement is kept on-device only.</li>
-  </ul>
-  <p>Contact: <a href="mailto:yusuff.gull@icloud.com">yusuff.gull@icloud.com</a></p>
+      <h3>Topladığımız veriler</h3>
+      <p><strong>Hiçbiri.</strong> Sekine'nin arka uç sunucusu, hesabı, girişi veya analiz/izleme yazılımı (SDK) yoktur. Reklam göstermez, reklam ağı içermez.</p>
 
-  <footer>Sekine · bağımsız olarak geliştirilmiştir.</footer>
+      <h3>Konum</h3>
+      <ul>
+        <li>Konumunuz, bulunduğunuz yere göre namaz vakitlerini belirlemek için <strong>cihazınızda</strong> işlenir.</li>
+        <li>Konumunuz tarafımızca <strong>toplanmaz, saklanmaz, satılmaz</strong> ve kimliğinizle ilişkilendirilmez. Vakit servislerine iletilen bilgi aşağıdaki "İnternet bağlantısı" bölümünde açıklanmıştır.</li>
+      </ul>
+
+      <h3>İnternet bağlantısı</h3>
+      <p>Sekine, seçtiğiniz il/ilçe için namaz vakitlerini bir kez indirip cihazınızda saklar ve ardından çevrimdışı çalışır. Vakitleri indirmek için Diyanet İşleri Başkanlığı kaynaklı vakit servisine (ezanvakti / namazvakti.diyanet.gov.tr) ve yedek olarak Aladhan vakit servisine yalnızca <strong>seçtiğiniz konumun bilgisi (il/ilçe veya koordinat)</strong> iletilir. Aylık imsakiyede Diyanet'in yayımladığı pencerenin ötesindeki günler için ("yaklaşık" vakitler) aynı konumun koordinatı (yaklaşık 1 km'ye yuvarlanmış olarak) Aladhan servisine iletilir. Kimliğinizi belirleyen hiçbir bilgi (isim, e-posta, cihaz kimliği vb.) gönderilmez.</p>
+
+      <h3>Bildirimler</h3>
+      <p>Namaz vakti bildirimleri tamamen cihazınızda, yerel olarak zamanlanır. Bildirim içeriği cihazınızdan dışarı çıkmaz.</p>
+
+      <h3>Satın almalar</h3>
+      <p>Uygulama içi satın almalar (Ömürlük Premium ve bağışlar) tamamen <strong>Apple</strong> tarafından yürütülür. Ödeme bilgilerinizi görmez, toplamaz ve saklamayız; satın alma durumu yalnızca cihazınızda tutulur. Kendi sunucumuz veya hesap sistemimiz yoktur.</p>
+
+      <h3>Çocukların gizliliği</h3>
+      <p>Sekine her yaştan kullanıcıya uygundur ve hiçbir kişisel veri toplamadığından çocuklardan da veri toplamaz.</p>
+
+      <h3>Değişiklikler</h3>
+      <p>Bu politika güncellenirse bu sayfada yayımlanır ve “Son güncelleme” tarihi değiştirilir.</p>
+    </div>
+  </section>
+
+  <section class="shell block policy" id="destek" aria-labelledby="destek-h">
+    <div class="policy-head">
+      <p class="label">06: DESTEK <span lang="en">/ Support</span></p>
+      <h2 id="destek-h">Destek</h2>
+    </div>
+    <div class="policy-body">
+      <p>Bir sorun, öneri veya sorunuz mu var? Doğrudan geliştiriciye ulaşır.</p>
+      <p class="support-row"><a class="btn btn-solid" href="mailto:yusuff.gull@icloud.com?subject=Sekine%20destek">yusuff.gull@icloud.com</a></p>
+      <div class="lang-note" lang="en">
+        <p id="privacy">Privacy policy in English: <a href="/sekine/en/#privacy" hreflang="en">English version →</a></p>
+        <p id="support">Support in English: <a href="/sekine/en/#support" hreflang="en">English version →</a></p>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-cols">
+      <nav aria-label="Sayfa">
+        <p class="foot-h">Sekine</p>
+        <ul>
+          <li><a href="#ritim">Ritim</a></li>
+          <li><a href="#ozellikler">Özellikler</a></li>
+          <li><a href="#premium">Premium</a></li>
+          <li><a href="#gizlilik">Gizlilik</a></li>
+          <li><a href="#destek">Destek</a></li>
+          <li><a href="/sekine/en/" hreflang="en" lang="en">English</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Geliştirici">
+        <p class="foot-h">Geliştirici</p>
+        <ul>
+          <li><a href="/tr/">Yusuf Fırat Gül</a></li>
+          <li><a href="/tr/#apps">Diğer uygulamalar</a></li>
+          <li><a href="https://apps.apple.com/app/id6796900944" rel="noopener">App Store ↗</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="foot-h">İletişim</p>
+        <ul>
+          <li><a href="mailto:yusuff.gull@icloud.com?subject=Sekine">yusuff.gull@icloud.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-meta">
+      <p>İstanbul <span data-clock-wrap hidden>: <time data-clock></time> </span>(UTC+3)</p>
+      <p>Elle yazılmış HTML ve CSS. Derleme adımı yok, izleyici yok. Sekine bağımsız olarak geliştirilmiştir.</p>
+    </div>
+  </div>
+  <p class="big-word" aria-hidden="true">sekine</p>
+</footer>
 </body>
 </html>

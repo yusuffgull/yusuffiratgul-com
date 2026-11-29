@@ -10,10 +10,11 @@ Plain HTML/CSS/JS, no build step.
 | `/tr/` | Turkish mirror of home |
 | `/sort-cafe/` `/merge-mine/` `/bloom-blocks/` | Privacy Policy (`#privacy`) + Support (`#support`) |
 | `/neydi-neydi/` | Gizlilik (`#gizlilik`) + Destek (`#destek`), English section `#privacy` |
-| `/sekine/` | Gizlilik (`#gizlilik`) + Destek (`#destek`), English section `#privacy` |
+| `/sekine/` | Turkish product page, then Gizlilik (`#gizlilik`) + Destek (`#destek`); `#privacy`/`#support` redirect to `/sekine/en/` |
+| `/sekine/en/` | English product page, then Privacy (`#privacy`) + Support (`#support`) |
 | `/billune/` | Privacy Policy (`#privacy`) + Support (`#support`), Turkish section `#gizlilik` / `#destek` |
 | `/app-ads.txt` | `google.com, pub-9225214452759054, DIRECT, f08c47fec0942fa0` |
-| `/sitemap.xml` | Sitemap for `/` and `/tr/` (with hreflang en/tr/x-default) and the six app pages |
+| `/sitemap.xml` | Sitemap for `/` and `/tr/` (with hreflang en/tr/x-default) the six app pages and `/sekine/en/` |
 | `site.js` | Small progressive-enhancement script for the home page (the page is readable with JS off) |
 | `assets/` | Self-hosted fonts (SIL OFL), 3dicons illustrations (CC0), app icons from App Store artwork |
 | `docs/design.md` | Design spec for the home page (tokens, layout, constraints) |
