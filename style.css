@@ -580,3 +580,8 @@ body.notfound .stamp { position: absolute; right: 6%; bottom: 22%; padding: 6px 
   body.notfound .stamp { animation: stamp .5s .35s cubic-bezier(.3,1.5,.5,1) both; }
 }
 @keyframes stamp { from { opacity: 0; transform: rotate(-12deg) scale(1.6); } }
+
+/* product footer links: filled hover, matching .inlink */
+body.product .foot-cols a { display: inline-block; padding: 4px 6px; margin: 0 -6px; border-radius: 8px; color: var(--ink); text-decoration: none; }
+body.product .foot-cols a:hover { background: var(--ink); color: var(--paper); }
+body.product .foot-cols a:focus-visible { outline-offset: 3px; }
