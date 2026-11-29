@@ -292,6 +292,13 @@ body.home .big-word { display: block; margin: 40px 0 0; padding: 0 clamp(20px, 4
 body.home .big-word { font-variant-ligatures: no-common-ligatures; text-align: left; max-width: 1120px; margin-left: auto; margin-right: auto; margin-bottom: -.12em; }
 @media (min-width: 720px) { body.home .foot-cols { grid-template-columns: 1fr 1fr 1fr; } }
 
+/* Cross-document view transitions: opted in everywhere so both documents always agree;
+   under reduced motion every transition animation is switched off (instant swap). */
+@view-transition { navigation: auto; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
 /* ---------- motion (opt-in only) ---------- */
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
@@ -305,7 +312,6 @@ body.home .big-word { font-variant-ligatures: no-common-ligatures; text-align: l
   body.home .verify-btn, body.home .copy-btn, body.home .menu-btn { transition: background-color .15s, color .15s, transform .2s ease, box-shadow .2s ease; }
   .top a, body.home .nav a, body.home .lang a, body.home .foot-cols a, body.home .textlink { transition: background-size .25s ease, color .15s; }
   body.home .wordmark::after { transition: opacity .2s ease, transform .3s cubic-bezier(.3,1.6,.5,1); }
-  @view-transition { navigation: auto; }
   body.home .wordmark { view-transition-name: brand; }
   body.home .idcard, .app-id { view-transition-name: idcard; }
   body.home .hero h1 { view-transition-name: hero-title; }
@@ -573,10 +579,10 @@ body.notfound .fields dd.bad { color: var(--link); }
 body.notfound .nf-links { display: flex; flex-wrap: wrap; gap: 12px; }
 body.notfound .pill { display: inline-flex; align-items: center; min-height: 48px; padding: 13px 24px; border-radius: 999px; border: 2px solid var(--ink); color: var(--ink); text-decoration: none; font-weight: 600; }
 body.notfound .pill.solid { background: var(--ink); color: var(--paper); }
-body.notfound .pill:hover { background: var(--accent); border-color: var(--accent); color: #030302; }
+body.notfound .pill:hover { background: var(--accent); border-color: var(--accent); color: #030302; transform: translateY(-2px); }
 body.notfound .stamp { position: absolute; right: 6%; bottom: 22%; padding: 6px 14px; border: 3px solid var(--link); border-radius: 8px; color: var(--link); font: 700 clamp(.9rem, 3vw, 1.3rem)/1 var(--mono); letter-spacing: .12em; transform: rotate(-12deg); opacity: .9; pointer-events: none; }
 @media (prefers-reduced-motion: no-preference) {
-  body.notfound .pill { transition: background-color .18s, color .18s, border-color .18s; }
+  body.notfound .pill { transition: background-color .18s, color .18s, border-color .18s, transform .2s ease; }
   body.notfound .stamp { animation: stamp .5s .35s cubic-bezier(.3,1.5,.5,1) both; }
 }
 @keyframes stamp { from { opacity: 0; transform: rotate(-12deg) scale(1.6); } }
@@ -647,3 +653,8 @@ body.product .policy-body li::marker { color: var(--accent); }
   ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }
 }
 body.product .now time { color: #030302; font: inherit; }
+
+/* anchor jumps are instant on product pages (smooth scrolling fought hover/scroll timing) */
+html:has(> body.product) { scroll-behavior: auto; }
+body.notfound .foot-meta a { display: inline-block; padding: 4px 0; color: var(--link); }
+body.notfound .foot-meta a:hover { text-decoration-thickness: 2px; text-decoration-color: var(--accent); }
