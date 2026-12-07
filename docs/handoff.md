@@ -1,11 +1,11 @@
 # Handoff
 
 ## CURRENT TASK
-SEO/metadata NEXT items 1-5 are implemented on `fix/seo-meta`: six policy pages now have descriptions,
-canonicals, Open Graph metadata and `<main>` landmarks; every page has the new SVG favicon; both home
-pages use a 1200x630 OG image, Twitter cards and dash-free copy; the Turkish description is under 160
-characters. Static parsing and internal target/anchor checks pass. The sandbox blocks both `.git` writes
-and localhost socket binding, so changes remain uncommitted and the required HTTP/curl check could not run.
+`feat/sekine-product-page` (not merged, not pushed): `/sekine/` is now a Turkish product landing page
+(APP ID card, day-rhythm band, features, Free/Premium, data ledger) followed by the unchanged Gizlilik
+(`#gizlilik`) and Destek (`#destek`) sections; `/sekine/en/` is the English mirror with `#privacy` and
+`#support`. An inline script on `/sekine/` forwards the old `#privacy` / `#support` anchors to `/sekine/en/`.
+The Turkish "Satın almalar" section now lists the annual subscription. `/404.html` redesigned.
 
 ## DONE
 - CV/portfolio home (EN `/`, TR `/tr/`), restyled policy pages via style.css, sitemap, hreflang

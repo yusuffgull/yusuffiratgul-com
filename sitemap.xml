@@ -29,7 +29,17 @@
   </url>
   <url>
     <loc>https://yusuffiratgul.com/sekine/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusuffiratgul.com/sekine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusuffiratgul.com/sekine/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusuffiratgul.com/sekine/"/>
+  </url>
+  <url>
+    <loc>https://yusuffiratgul.com/sekine/en/</loc>
+    <lastmod>2026-11-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://yusuffiratgul.com/sekine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yusuffiratgul.com/sekine/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yusuffiratgul.com/sekine/"/>
   </url>
   <url>
     <loc>https://yusuffiratgul.com/neydi-neydi/</loc>

@@ -217,7 +217,29 @@
     });
   }
 
+  /* ---------- Sekine day band: "now" marker in Istanbul time ---------- */
+  function initNow() {
+    var el = $('[data-now]');
+    var out = el && $('[data-now-time]', el);
+    if (!el || !out || !window.Intl || !Intl.DateTimeFormat) return;
+    var fmt;
+    try {
+      fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
+    } catch (e) { return; }
+    function tick() {
+      var hm = fmt.format(new Date()).split(':');
+      var mins = (parseInt(hm[0], 10) % 24) * 60 + parseInt(hm[1], 10);
+      if (isNaN(mins)) return;
+      el.style.setProperty('--t', (mins / 1440).toFixed(4));
+      out.textContent = hm[0] + ':' + hm[1];
+      el.hidden = false;
+    }
+    tick();
+    setInterval(tick, 30000);
+  }
+
   initClock();
+  initNow();
   initCopy();
   initHeader();
   initMenu();

@@ -3,18 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page not found — Yusuf Fırat Gül</title>
+<title>Page not found: Yusuf Fırat Gül</title>
 <meta name="robots" content="noindex">
+<meta name="description" content="This page does not exist. Sayfa bulunamadı.">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#fff3e7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17120d" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="/assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 </head>
-<body>
-<div class="wrap">
-  <h1>Page not found</h1>
-  <p class="lead">The page you are looking for doesn't exist or may have been moved.</p>
-  <a href="/">Back to the home page</a>
+<body class="home notfound">
+<a class="skip" href="#main">Skip to content</a>
 
-  <footer>© 2026 Yusuf Fırat Gül</footer>
-</div>
+<header class="site-header">
+  <div class="shell bar">
+    <div class="brand">
+      <a class="wordmark" href="/" aria-label="yfg. Yusuf Fırat Gül, home">yfg.</a>
+      <span class="status">ERROR · 404</span>
+    </div>
+    <nav class="lang" aria-label="Language">
+      <a href="/" hreflang="en" lang="en">EN</a> / <a href="/tr/" hreflang="tr" lang="tr">TR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="shell nf" aria-labelledby="nf-h">
+    <div>
+      <p class="eyebrow">ERROR 404 · <span lang="tr">HATA 404</span></p>
+      <h1 id="nf-h">This page didn't pass verification. <span lang="tr">Bu sayfa doğrulanamadı.</span></h1>
+      <p class="lede">The address may be mistyped, or the page may have moved. <span lang="tr">Adres yanlış yazılmış ya da sayfa taşınmış olabilir.</span></p>
+      <p class="nf-links">
+        <a class="pill solid" href="/">Back to the home page</a>
+        <a class="pill" href="/tr/" hreflang="tr" lang="tr">Ana sayfaya dön</a>
+        <a class="pill" href="/sekine/">Sekine</a>
+      </p>
+    </div>
+    <div class="hero-stage">
+      <figure class="idcard">
+        <figcaption class="sr-only">An ID card that was not recognised: status 404, page not found.</figcaption>
+        <div class="id-top"><span>ID NOT RECOGNIZED · <span lang="tr">KİMLİK TANINMADI</span></span><span class="country">404</span><span class="id-chip" aria-hidden="true"></span></div>
+        <div class="id-main">
+          <div class="photo" aria-hidden="true"><span>?</span></div>
+          <dl class="fields">
+            <div><dt>Status / <span lang="tr">Durum</span></dt><dd class="bad">404</dd></div>
+            <div><dt>Page / <span lang="tr">Sayfa</span></dt><dd>Not found</dd></div>
+            <div><dt>Match / <span lang="tr">Eşleşme</span></dt><dd class="bad">0%</dd></div>
+            <div><dt>Next step / <span lang="tr">Sonraki adım</span></dt><dd>Go home</dd></div>
+          </dl>
+        </div>
+<pre class="mrz" aria-hidden="true">P&lt;404&lt;&lt;PAGE&lt;NOT&lt;FOUND&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
+SAYFA&lt;BULUNAMADI&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
+&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;0</pre>
+        <span class="stamp" aria-hidden="true">VOID</span>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell">
+    <div class="foot-meta">
+      <p>© 2026 Yusuf Fırat Gül · <a href="mailto:yusuff.gull@icloud.com">yusuff.gull@icloud.com</a></p>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
